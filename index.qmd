@@ -1,0 +1,16 @@
+---
+title: "My first page"
+format: html
+---
+```{r}
+#| echo: false
+library(reactable)
+```
+
+```{r}
+reactable(infert)
+```
+```{r}
+plot(women)
+```
+
